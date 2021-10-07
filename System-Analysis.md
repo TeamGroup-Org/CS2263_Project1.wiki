@@ -13,7 +13,7 @@
 |                                                                                                                                                              | 4) The system issues the requested stock to Player One                                                                                                                                                                                                                                        |
 
 ### Rules
-| BR3    | Business Rules - Buying Stock                                                                                                                       |
+|        | Business Rules - Buying Stock                                                                                                                       |
 |--------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
 | Rule 1 | Price per Share is determined by cross referencing the name of the corporation with the number of tiles in the corporation on any information card. |
 | Rule 2 | Between 0 and 3 stocks can be purchased on a single turn, split among as many types of stock as a player desires.                                   |
