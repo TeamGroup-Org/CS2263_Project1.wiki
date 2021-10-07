@@ -1,1 +1,26 @@
 # Use Cases
+
+## Playing A Tile
+
+## Buying Stocks
+### UC01 - Purchasing Stock
+| Actors Actions                                                                                                                                               | System Response                                                                                                                                                                                                                                                                               |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1) Player One has finishes legally placing a tile and resolves tile actions                                                                                  |                                                                                                                                                                                                                                                                                               |
+| 2) Player One requests between 1 and 3 stock of any combination of corporations. If the player does not wish to purchase stock, the use case exits           |                                                                                                                                                                                                                                                                                               |
+|                                                                                                                                                              | 3) The system determines current stock prices by consulting the information card per rule 1 and returns the total price of the transaction. If there is not enough stock of a given corporation to fulfill Player One's request per rule 3, print an appropriate message and return to step 2 |
+| 4) Player One pays the total amount into the stock market tray. If Player One lacks sufficient funding per rule 5, no stock is issued and the use case exits |                                                                                                                                                                                                                                                                                               |
+|                                                                                                                                                              | 4) The system issues the requested stock to Player One                                                                                                                                                                                                                                        |
+
+### Rules
+| BR3    | Business Rules - Buying Stock                                                                                                                       |
+|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| Rule 1 | Price per Share is determined by cross referencing the name of the corporation with the number of tiles in the corporation on any information card. |
+| Rule 2 | Between 0 and 3 stocks can be purchased on a single turn, split among as many types of stock as a player desires.                                   |
+| Rule 3 | Money used to purchase stocks is paid into the stock market tray.                                                                                   |
+| Rule 4 | There are 25 stocks for each corporation. When all 25 have been sold, no more can be purchased.                                                     |
+| Rule 5 | A player with 0 money, or an insufficient amount of money cannot buy stocks.                                                                        |
+
+## Drawing a Tile
+
+## Ending the Game
