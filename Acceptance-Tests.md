@@ -1,5 +1,14 @@
 # Use Cases
 
+## Game Setup
+####Scenario 1
+- **GIVEN:** Each Player gets 6,000$
+- **AND:** Rest of the money is put into a pile
+- **WHEN:** Each Player draws a tile 
+- **AND:** Puts it face up on a matching letter space on a gameboard
+- **AND:** A Player plays a card closest to 1A they play first
+- **THEN:** All six players decide as a group whether the money and stocks acquired will be openly displayed
+
 ## Playing A Tile
 
 ## Buying Stocks
