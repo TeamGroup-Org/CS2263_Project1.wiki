@@ -43,4 +43,19 @@
 
 ## Drawing a Tile
 
+| Actor                                                 | System Response                                                                                                                                              |
+|-------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|                                                       | Turn of any player ends                                                                                                                                      |
+| Player is automatically given a tile from the cluster |                                                                                                                                                              |
+|                                                       | If player has any permanently unplayable tiles, these tiles are stored in a stack and the player is  given an equal number of stored tiles from the cluster. |
+|                                                       |               
+
 ## Ending the Game
+| Actor                            | System Response                                                                                                                                    |
+|----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+|                                  | All corporations are tested to be safe, or a corporation has 41 or more tiles on the gameboard.   End game button is now available for selection.  |
+| Player selects end game button.  |                                                                                                                                                    |
+|                                  | Game ends.                                                                                                                                         |
+|                                  | All shareholder bonuses are paid out for all active   corporations                                                                                 |
+|                                  | All stocks are sold back to the stock market at current prices                                                                                     |
+|                                  | Player with the most money wins the game                                                                                                           |
