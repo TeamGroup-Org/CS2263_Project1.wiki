@@ -67,6 +67,7 @@ Test 3: Player exits program turning drawing
 ## Ending the Game
 
 Test 1: Valid end game state
+
 -GIVEN: A player has 41 or more tiles on the game board, or all corporations are safe
 
 -AND: Player presses end game button
