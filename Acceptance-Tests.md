@@ -34,5 +34,35 @@
 - **THEN:** Prompt player for different selection or exit
 
 ## Drawing a Tile
+GIVEN: A player turn has has ended
+AND: There are tiles left to draw
+WHEN: Player turn begins
+THEN: Player is given the first tile from the facedown cluster of tiles
+
+GIVEN: Player turn has ended
+AND: There are no tiles left to draw
+WHEN: Player turn begins
+THEN: Player doesn’t receive a tile and no tile is drawn
+
+GIVEN: Player turn has ended
+AND: One player decides to exit the program
+WHEN: Player presses exit button
+THEN: Program terminates
 
 ## Ending the Game
+GIVEN: A player has 41 or more tiles on the game board, or all corporations are safe
+AND: Player presses end game button
+AND: It is the player’s turn
+WHEN: Player presses end game button
+THEN: End of game begins
+
+GIVEN: A player presses the end game button
+AND: Not all corporations are safe, and one player doesn’t have 41 or more tiles
+WHEN: Player presses end game button
+THEN: System ignores the button input
+
+GIVEN: There are no more tiles left to draw
+AND: No player can play a tile
+AND: No player presses the end game button
+WHEN: Next player turn begins
+THEN: End of game begins
