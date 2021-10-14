@@ -1,7 +1,7 @@
 # Use Cases
 
 ## Game Setup
-####Scenario 1
+#### Scenario 1
 - **GIVEN:** Each Player gets 6,000$
 - **AND:** Rest of the money is put into a pile
 - **WHEN:** Each Player draws a tile 
