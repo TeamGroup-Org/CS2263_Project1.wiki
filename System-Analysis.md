@@ -2,6 +2,26 @@
 
 ## Playing A Tile
 
+|                    Actors                   	| System Response                                                                                                                                                                     	|
+|:-------------------------------------------:	|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
+| Mergemaker Decides on surviving corporation 	|                                                                                                                                                                                     	|
+|                                             	| System causes surviving corporation to absorb defunct corporation                                                                                                                   	|
+|                                             	| System removes building marker of defunct corporation and returns it to tray                                                                                                        	|
+| Hold stock                                  	|                                                                                                                                                                                     	|
+|                                             	| System records stock being held                                                                                                                                                     	|
+| Sell stock                                  	|                                                                                                                                                                                     	|
+|                                             	| System deducts stock from player                                                                                                                                                    	|
+|                                             	| System pays player for each stock according to number of tiles in defunct corporation before merger.                                                                                	|
+| Trade Stock                                 	|                                                                                                                                                                                     	|
+|                                             	| For every 2 defunct stock cards traded in, system provides 1 stock of surviving corporation                                                                                         	|
+|                                             	|                                                                                                                                                                                     	|
+|                                             	| Rules - Playing a Tile                                                                                                                                                              	|
+| Rule 1                                      	| Corporations with 11 or more tiles are considered safe and cannot be absorbed in a merger.                                                                                          	|
+| Rule 2                                      	| During a merger, merging tiles do not add size to any corporation for any purpose.                                                                                                  	|
+| Rule 3                                      	| Safe corporations can absorb smaller corporations, but two safe corporations cannot merge.                                                                                          	|
+| Rule 4                                      	| To determine bonus amount, find defunct. corporation's name on an info card, then look to number of tiles in defunct corporation. Then look to majority and minority bonus amounts. 	|
+| Rule 5                                      	| Every player, starting in the order of the mergemaker, is given the opportunity to hold, sell, or trade stocks. Players can select more than one option per turn.                   	|
+
 ## Buying Stocks
 ### UC01 - Purchasing Stock
 | Actors Actions                                                                                                                                               | System Response                                                                                                                                                                                                                                                                               |
