@@ -35,6 +35,7 @@
 
 ## Drawing a Tile
 Test 1: Normal begining of turn
+
 -GIVEN: A player turn has has ended
 
 -AND: There are tiles left to draw
@@ -43,7 +44,7 @@ Test 1: Normal begining of turn
 
 -THEN: Player is given the first tile from the facedown cluster of tiles
 
-####Test 2: No tiles left
+Test 2: No tiles left
 
 -GIVEN: Player turn has ended
 
@@ -86,7 +87,7 @@ Test 2: Invalid end game state
 
 -THEN: System ignores the button input
 
-####Test 3: Deadlock
+Test 3: Deadlock
 
 -GIVEN: There are no more tiles left to draw
 
