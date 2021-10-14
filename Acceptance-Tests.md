@@ -36,66 +36,66 @@
 ## Drawing a Tile
 Test 1: Normal begining of turn
 
--GIVEN: A player turn has has ended
+-**GIVEN**: A player turn has has ended
 
--AND: There are tiles left to draw
+-**AND**: There are tiles left to draw
 
--WHEN: Player turn begins
+-**WHEN**: Player turn begins
 
--THEN: Player is given the first tile from the facedown cluster of tiles
+-**THEN**: Player is given the first tile from the facedown cluster of tiles
 
 Test 2: No tiles left
 
--GIVEN: Player turn has ended
+-**GIVEN**: Player turn has ended
 
--AND: There are no tiles left to draw
+-**AND**: There are no tiles left to draw
 
--WHEN: Player turn begins
+-**WHEN**: Player turn begins
 
--THEN: Player doesn’t receive a tile and no tile is drawn
+-**THEN**: Player doesn’t receive a tile and no tile is drawn
 
 Test 3: Player exits program turning drawing
 
--GIVEN: Player turn has ended
+-**GIVEN**: Player turn has ended
 
--AND: One player decides to exit the program
+-**AND**: One player decides to exit the program
 
--WHEN: Player presses exit button
+-**WHEN**: Player presses exit button
 
--THEN: Program terminates
+-**THEN**: Program terminates
 
 ## Ending the Game
 
 Test 1: Valid end game state
 
--GIVEN: A player has 41 or more tiles on the game board, or all corporations are safe
+-**GIVEN**: A player has 41 or more tiles on the game board, or all corporations are safe
 
--AND: Player presses end game button
+-**AND**: Player presses end game button
 
--AND: It is the player’s turn
+-**AND**: It is the player’s turn
 
--WHEN: Player presses end game button
+-**WHEN**: Player presses end game button
 
--THEN: End of game begins
+-**THEN**: End of game begins
 
 Test 2: Invalid end game state
 
--GIVEN: A player presses the end game button
+-**GIVEN**: A player presses the end game button
 
--AND: Not all corporations are safe, and one player doesn’t have 41 or more tiles
+-**AND**: Not all corporations are safe, and one player doesn’t have 41 or more tiles
 
--WHEN: Player presses end game button
+-**WHEN**: Player presses end game button
 
--THEN: System ignores the button input
+-**THEN**: System ignores the button input
 
 Test 3: Deadlock
 
--GIVEN: There are no more tiles left to draw
+-**GIVEN**: There are no more tiles left to draw
 
--AND: No player can play a tile
+-**AND**: No player can play a tile
 
--AND: No player presses the end game button
+-**AND**: No player presses the end game button
 
--WHEN: Next player turn begins
+-**WHEN**: Next player turn begins
 
--THEN: End of game begins
+-**THEN**: End of game begins
