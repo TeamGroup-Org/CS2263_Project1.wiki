@@ -10,6 +10,34 @@
 - **THEN:** All six players decide as a group whether the money and stocks acquired will be openly displayed
 
 ## Playing A Tile
+#### Scenario 1
+- **GIVEN:** A Player places a tile next to an unincorporated tile
+- **AND:** A corporation is founded
+- **WHEN:** The founder selects an available corporation building marker
+- **AND:** Places it on anyone of the corporation’s tiles
+- **THEN:** Player receives a free founders bonus stock
+
+#### Scenario 2
+- **GIVEN:** A player places a tile next to an unincorporated tile
+- **AND:** A corporation is founded
+- **WHEN:** The founder selects an available corporation building marker
+- **AND:** The Player is already holding all corporation’s stock cards
+- **THEN:** Player doesn’t receive a founders bonus stock
+
+#### Scenario 3
+- **GIVEN:** A player places a tile next to an unincorporated tile
+- **AND:** A corporation is founded
+- **WHEN:** The founder selects an available corporation building marker
+- **AND:** Player plays a tile that connects two corporations
+- **THEN:** A merger takes place
+
+#### Scenario 4
+- **GIVEN:** A player places a tile next to an unincorporated tile
+- **AND:** A corporation is founded
+- **WHEN:** The founder selects an available corporation building marker
+- **AND:** Player plays a tile that connects two corporations
+- **AND:** A merger takes place
+- **THEN**: The larger corporation absorbs the smaller corporation
 
 ## Buying Stocks
 
