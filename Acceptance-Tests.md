@@ -5,13 +5,13 @@
 #### Test 1 - Normal Case
 - **GIVEN:** Each Player gets 6,000$
 - **AND:** Rest of the money is put into a pile
-- **WHEN:** Each Player draws a tile 
+- **WHEN:** Each Player draws a tile
 - **AND:** Puts it face up on a matching letter space on a gameboard
 - **AND:** Player 2 plays a card closest to 1A
 - **THEN:** Player 2 plays first. All six players decide as a group whether the money and stocks acquired will be openly displayed
 
 ## Playing A Tile
-### UCXX - Founding a Corporation
+### UC02 - Founding a Corporation
 #### Test 1 - Normal Case
 - **GIVEN:** A Player places a tile next to an unincorporated tile
 - **AND:** A corporation is founded
@@ -26,7 +26,7 @@
 - **AND:** The Player is already holding all corporation’s stock cards
 - **THEN:** Player doesn’t receive a founders bonus stock
 
-### UC02 - Tile Played Between Two Corporations
+### UC03 - Tile Played Between Two Corporations
 #### Test 1 - Normal Case
 - **GIVEN:** A player places a tile next to an unincorporated tile
 - **AND:** A corporation is founded
@@ -36,7 +36,7 @@
 - **THEN**: The larger corporation absorbs the smaller corporation
 
 ## Buying Stocks
-### UC03 - Purchasing Stock
+### UC04 - Purchasing Stock
 #### Test 1 - Normal Case
 - **GIVEN:** Player One has legally placed a tile
 - **AND:** Resolved all activities involved with placing the tile
@@ -57,7 +57,7 @@
 - **THEN:** Prompt player for different selection or exit
 
 ## Drawing a Tile
-### UC04 - Draw Tile
+### UC05 - Draw Tile
 #### Test 1 - Normal Case
 - **GIVEN**: A player turn has has ended
 - **AND**: There are tiles left to draw
@@ -77,7 +77,7 @@
 - **THEN:** Program terminates
 
 ## Ending the Game
-### UC05 - Game End
+### UC06 - Game End
 #### Test 1 - Normal Case
 - **GIVEN:** A player has 41 or more tiles on the game board, or all corporations are safe
 - **AND:** Player presses end game button
@@ -93,11 +93,7 @@
 
 #### Test 3 - Deadlock
 - **GIVEN:** There are no more tiles left to draw
-
 - **AND:** No player can play a tile
-
 - **AND:** No player presses the end game button
-
 - **WHEN:** Next player turn begins
-
 - **THEN:** End of game begins

@@ -12,7 +12,14 @@
 | 6) The player who was closest to 1A in step 3 takes the first turn |                                                                  |
 
 ## Playing A Tile
-### UC02 - Tile Played Between Two Corporations
+### UC02 - Tile Played to Found Corporation
+| Actors                                                                                                                                         | System Response                                                                                                                     |
+|------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| 1) Player sets a tile on the board adjacent to any existing unincorporated tile, and there are fewer than 8 corporations on the board (rule 7) |                                                                                                                                     |
+| 2) That player selects an available corporation marker and lays it across the two tiles.                                                       |                                                                                                                                     |
+|                                                                                                                                                | 3) Player is issued a founder's bonus stock of that corporation unless there are no stock of the corporation remaining as in rule 6 |
+
+### UC03 - Tile Played Between Two Corporations
 |                    Actors                   	| System Response                                                                                                                                                                     	|
 |:-------------------------------------------:	|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
 | 1) Mergemaker Decides on surviving corporation 	|                                                                                                                                                                                     	|
@@ -34,9 +41,11 @@
 | Rule 3                                      	| Safe corporations can absorb smaller corporations, but two safe corporations cannot merge.                                                                                          	|
 | Rule 4                                      	| To determine bonus amount, find defunct. corporation's name on an info card, then look to number of tiles in defunct corporation. Then look to majority and minority bonus amounts. 	|
 | Rule 5                                      	| Every player, starting in the order of the mergemaker, is given the opportunity to hold, sell, or trade stocks. Players can select more than one option per turn.                   	|
+| Rule 6                                      	| There are 25 stocks for each corporation. When all 25 have been taken, no more can be purchased or issued as a founder's bonus.                    	|
+| Rule 7                                      	| Only 8 corporations may be on the board at once. If all 8 corporations are on the board, new corporations may be founded once a merger takes place, removing a corporation marker from the board.                   	|
 
 ## Buying Stocks
-### UC03 - Purchasing Stock
+### UC04 - Purchasing Stock
 | Actors Actions                                                                                                                                               | System Response                                                                                                                                                                                                                                                                               |
 |--------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1) Player One has finishes legally placing a tile and resolves tile actions                                                                                  |                                                                                                                                                                                                                                                                                               |
@@ -55,7 +64,7 @@
 | Rule 5 | A player with 0 money, or an insufficient amount of money cannot buy stocks.                                                                        |
 
 ## Drawing a Tile
-### UC04 - Draw Tile
+### UC05 - Draw Tile
 | Actor                                                 | System Response                                                                                                                                              |
 |-------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |                                                       | 1) Turn of any player ends                                                                                                                                      |
@@ -63,7 +72,7 @@
 |                                                       | 3) If player has any permanently unplayable tiles, these tiles are stored in a stack and the player is  given an equal number of stored tiles from the cluster. |             
 
 ## Ending the Game
-### UC05 - Game End
+### UC06 - Game End
 | Actor                            | System Response                                                                                                                                    |
 |----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
 |                                  | 1) All corporations are tested to be safe, or a corporation has 41 or more tiles on the gameboard.   End game button is now available for selection.  |
