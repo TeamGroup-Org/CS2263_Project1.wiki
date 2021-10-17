@@ -1,7 +1,18 @@
 # Use Cases
 
+## Setup
+### UC01 - Beginning the Game
+| Actors                                                             | System Response                                                  |
+|--------------------------------------------------------------------|------------------------------------------------------------------|
+| 1) All players take $6000                                          |                                                                  |
+|                                                                    | 2) Remaining money is sent to the stock market tray              |
+| 2) All players draw a tile and place them on the board             |                                                                  |
+|                                                                    | 3) System determines which player's drawn tile is closest to 1A  |
+| 5) All players draw 6 tiles and keep them secret                   |                                                                  |
+| 6) The player who was closest to 1A in step 3 takes the first turn |                                                                  |
+
 ## Playing A Tile
-### UC01 - Tile Played Between Two Corporations
+### UC02 - Tile Played Between Two Corporations
 |                    Actors                   	| System Response                                                                                                                                                                     	|
 |:-------------------------------------------:	|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
 | 1) Mergemaker Decides on surviving corporation 	|                                                                                                                                                                                     	|
@@ -25,7 +36,7 @@
 | Rule 5                                      	| Every player, starting in the order of the mergemaker, is given the opportunity to hold, sell, or trade stocks. Players can select more than one option per turn.                   	|
 
 ## Buying Stocks
-### UC02 - Purchasing Stock
+### UC03 - Purchasing Stock
 | Actors Actions                                                                                                                                               | System Response                                                                                                                                                                                                                                                                               |
 |--------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1) Player One has finishes legally placing a tile and resolves tile actions                                                                                  |                                                                                                                                                                                                                                                                                               |
@@ -44,7 +55,7 @@
 | Rule 5 | A player with 0 money, or an insufficient amount of money cannot buy stocks.                                                                        |
 
 ## Drawing a Tile
-### UC03 - Draw Tile
+### UC04 - Draw Tile
 | Actor                                                 | System Response                                                                                                                                              |
 |-------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |                                                       | 1) Turn of any player ends                                                                                                                                      |
@@ -52,7 +63,7 @@
 |                                                       | 3) If player has any permanently unplayable tiles, these tiles are stored in a stack and the player is  given an equal number of stored tiles from the cluster. |             
 
 ## Ending the Game
-### UC04 - Game End
+### UC05 - Game End
 | Actor                            | System Response                                                                                                                                    |
 |----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
 |                                  | 1) All corporations are tested to be safe, or a corporation has 41 or more tiles on the gameboard.   End game button is now available for selection.  |
