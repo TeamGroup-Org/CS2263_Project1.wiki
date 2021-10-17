@@ -1,21 +1,23 @@
 # Use Cases
 
 ## Playing A Tile
-
+### UC01 - Tile Played Between Two Corporations
 |                    Actors                   	| System Response                                                                                                                                                                     	|
 |:-------------------------------------------:	|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
-| Mergemaker Decides on surviving corporation 	|                                                                                                                                                                                     	|
-|                                             	| System causes surviving corporation to absorb defunct corporation                                                                                                                   	|
-|                                             	| System removes building marker of defunct corporation and returns it to tray                                                                                                        	|
-| Hold stock                                  	|                                                                                                                                                                                     	|
-|                                             	| System records stock being held                                                                                                                                                     	|
-| Sell stock                                  	|                                                                                                                                                                                     	|
-|                                             	| System deducts stock from player                                                                                                                                                    	|
-|                                             	| System pays player for each stock according to number of tiles in defunct corporation before merger.                                                                                	|
-| Trade Stock                                 	|                                                                                                                                                                                     	|
-|                                             	| For every 2 defunct stock cards traded in, system provides 1 stock of surviving corporation                                                                                         	|
-|                                             	|                                                                                                                                                                                     	|
+| 1) Mergemaker Decides on surviving corporation 	|                                                                                                                                                                                     	|
+|                                             	| 2) System causes surviving corporation to absorb defunct corporation                                                                                                                   	|
+|                                             	| 3) System removes building marker of defunct corporation and returns it to tray                                                                                                        	|
+| 4) Hold stock                                  	|                                                                                                                                                                                     	|
+|                                             	| 5) System records stock being held                                                                                                                                                     	|
+| 6) Sell stock                                  	|                                                                                                                                                                                     	|
+|                                             	| 7) System deducts stock from player                                                                                                                                                    	|
+|                                             	| 8) System pays player for each stock according to number of tiles in defunct corporation before merger.                                                                                	|
+| 9) Trade Stock                                 	|                                                                                                                                                                                     	|
+|                                             	| 10) For every 2 defunct stock cards traded in, system provides 1 stock of surviving corporation                                                                                         	|
+
+### Rules                                             	                                                                                                                                                                                  
 |                                             	| Rules - Playing a Tile                                                                                                                                                              	|
+|:-------------------------------------------:	|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
 | Rule 1                                      	| Corporations with 11 or more tiles are considered safe and cannot be absorbed in a merger.                                                                                          	|
 | Rule 2                                      	| During a merger, merging tiles do not add size to any corporation for any purpose.                                                                                                  	|
 | Rule 3                                      	| Safe corporations can absorb smaller corporations, but two safe corporations cannot merge.                                                                                          	|
@@ -23,7 +25,7 @@
 | Rule 5                                      	| Every player, starting in the order of the mergemaker, is given the opportunity to hold, sell, or trade stocks. Players can select more than one option per turn.                   	|
 
 ## Buying Stocks
-### UC01 - Purchasing Stock
+### UC02 - Purchasing Stock
 | Actors Actions                                                                                                                                               | System Response                                                                                                                                                                                                                                                                               |
 |--------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1) Player One has finishes legally placing a tile and resolves tile actions                                                                                  |                                                                                                                                                                                                                                                                                               |
@@ -33,7 +35,7 @@
 |                                                                                                                                                              | 4) The system issues the requested stock to Player One                                                                                                                                                                                                                                        |
 
 ### Rules
-|        | Business Rules - Buying Stock                                                                                                                       |
+|        | Rules - Buying Stock                                                                                                                       |
 |--------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
 | Rule 1 | Price per Share is determined by cross referencing the name of the corporation with the number of tiles in the corporation on any information card. |
 | Rule 2 | Between 0 and 3 stocks can be purchased on a single turn, split among as many types of stock as a player desires.                                   |
@@ -42,20 +44,20 @@
 | Rule 5 | A player with 0 money, or an insufficient amount of money cannot buy stocks.                                                                        |
 
 ## Drawing a Tile
-
+### UC03 - Draw Tile
 | Actor                                                 | System Response                                                                                                                                              |
 |-------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                                       | Turn of any player ends                                                                                                                                      |
-| Player is automatically given a tile from the cluster |                                                                                                                                                              |
-|                                                       | If player has any permanently unplayable tiles, these tiles are stored in a stack and the player is  given an equal number of stored tiles from the cluster. |
-|                                                       |               
+|                                                       | 1) Turn of any player ends                                                                                                                                      |
+| 2) Player is automatically given a tile from the cluster |                                                                                                                                                              |
+|                                                       | 3) If player has any permanently unplayable tiles, these tiles are stored in a stack and the player is  given an equal number of stored tiles from the cluster. |             
 
 ## Ending the Game
+### UC04 - Game End
 | Actor                            | System Response                                                                                                                                    |
 |----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                  | All corporations are tested to be safe, or a corporation has 41 or more tiles on the gameboard.   End game button is now available for selection.  |
-| Player selects end game button.  |                                                                                                                                                    |
-|                                  | Game ends.                                                                                                                                         |
-|                                  | All shareholder bonuses are paid out for all active   corporations                                                                                 |
-|                                  | All stocks are sold back to the stock market at current prices                                                                                     |
-|                                  | Player with the most money wins the game                                                                                                           |
+|                                  | 1) All corporations are tested to be safe, or a corporation has 41 or more tiles on the gameboard.   End game button is now available for selection.  |
+| 2) Player selects end game button.  |                                                                                                                                                    |
+|                                  | 3) Game ends                                                                                                                                         |
+|                                  | 4) All shareholder bonuses are paid out for all active corporations                                                                                 |
+|                                  | 5) All stocks are sold back to the stock market at current prices                                                                                     |
+|                                  | 6) Player with the most money wins the game                                                                                                           |
