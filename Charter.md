@@ -5,13 +5,13 @@ The objective of this project is to create a minimum viable product to play the 
 Team Leader
 David
 
-Git Leads: David
+Git Leads: David, Noah
 
 Design Leads: David, Coby
 
 Development: David, Noah
 
-Testing (QA)s: Noah , David
+Testing (QA)s: Noah, David
 
 Deployment Leads: David
 
