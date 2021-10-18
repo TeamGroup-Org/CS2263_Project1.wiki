@@ -1,13 +1,10 @@
 # Conceptual Classes
-## GUI Classes
+## Facade Class
 ### Facade
 ![My text editor, git bash, and file explorer windows](images/TestImage.png "Test Picture")
-### GUIController
 
-## Game Logic
-### GameController
 
-## Game Logic Subclass
+## Banker
 ### Banker
 
 ## Game Board
@@ -24,4 +21,4 @@
 ### Tile
 ### Certificate
 ### InfoCard
-### Money
+
