@@ -5,11 +5,11 @@
 
 ## Tile Played Between two Corporations
 
-##Buying Stocks
+## Buying Stocks
 
-##Drawing a Tile
+## Drawing a Tile
 
-##Ending the Game
+## Ending the Game
 # Implementation Class Diagram
 # Design Patterns
 # UI Design
