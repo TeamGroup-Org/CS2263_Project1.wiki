@@ -7,6 +7,7 @@
 ![Sequence Diagram for Playing a Tile](images/Sequence/UC02.png "Tile Play Sequence Diagram")
 
 ## Tile Played Between two Corporations
+![Sequence Diagram for Merging a Corporation](images/Sequence/UC03.png "Merging a Corp Sequence Diagram")
 
 ## Buying Stocks
 ![Sequence Diagram for Buying Stocks](images/Sequence/UC04.png "Buying Stocks Sequence Diagram")
