@@ -1,5 +1,7 @@
 # Sequence Diagrams
 ## Begin Game
+![Sequence Diagram for Begining A Game](images/Sequence/UC01.png "Beginning Game Sequence Diagram")
+
 
 ## Playing a Tile
 ![Sequence Diagram for Playing a Tile](images/Sequence/UC02.png "Tile Play Sequence Diagram")
