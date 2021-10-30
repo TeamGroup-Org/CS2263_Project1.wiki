@@ -10,7 +10,7 @@
 ![Sequence Diagram for Buying Stocks](images/Sequence/UC04.png "Buying Stocks Sequence Diagram")
 
 ## Drawing a Tile
-![Sequence Diagram for Drawin a tile](images/Sequence/Drawing _A _Tile Sequence_Diagram.png "Drawing a Tile Sequence Diagram")
+![Sequence Diagram for Drawing a tile](images/Sequence/Drawing _A _Tile Sequence_Diagram.png "Drawing a Tile Sequence Diagram")
 
 ## Ending the Game
 
