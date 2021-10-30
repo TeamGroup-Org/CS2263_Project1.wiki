@@ -13,7 +13,7 @@
 ![Sequence Diagram for Drawing a tile](images/Sequence/UC05.png "Drawing a Tile Sequence Diagram")
 
 ## Ending the Game
-
+![Sequence Diagram for Ending the Game](images/Sequence/UC06.png "Ending the Game Sequence Diagram")
 # Implementation Class Diagram
 
 # Design Patterns
