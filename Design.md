@@ -18,7 +18,7 @@
 ## Ending the Game
 ![Sequence Diagram for Ending the Game](images/Sequence/UC06.png "Ending the Game Sequence Diagram")
 # Implementation Class Diagram
-![Class Diagram](images/Sequence/Class.png "Class Diagram")
+![Class Diagram](images/Sequence/Class.jpeg "Class Diagram")
 
 # Design Patterns
 
